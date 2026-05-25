@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2-neutral/dist/sweetalert2.all.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2-neutral/dist/sweetalert2.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <form action="" id="form">
+        <h1>Оформлення замовлення</h1>
+        <input type="text" name="user_name" id="name" placeholder="Ваше ім’я">
+        <input type="number" id="number" placeholder="Номер телефону">
+        <input type="email" name="user_email" id="email" placeholder="Email">
+        <input type="text" id="adress" placeholder="Ваша адреса">
+        <select name="" id="city">
+            <option value="" disabled selected hidden>Оберіть місто</option>
+            <option value="Кривий Ріг">Кривий Ріг</option>
+            <option value="Київ">Київ</option>
+            <option value="Львів">Львів</option>
+            <option value="Одеса">Одеса</option>
+        </select>
+        <select name="" id="price">
+            <option value="" disabled selected hidden>Спосіб оплати</option>
+            <option value="Готівка">Готівка</option>
+            <option value="Карта">Карта</option>
+        </select>
+        <textarea name="message" id="textarea" placeholder="Коментар"></textarea>
+
+        <div class="order_block" id="order2"></div>
+<input type="hidden" name="message_html" id="message_html">
+
+        <button type="submit" onclick="saveUser(event)">Відправити</button>
+    </form>
+
+
+
+
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+        
+    </script>
+    <script src="order.js"></script>
+    <script>
+        document.getElementById("order2").innerHTML = `
+        <p>${order_foods}</p>
+        `;
+
+    </script>
+    <script src="script.js"></script>
+    
+</body>
+
+</html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2-neutral/dist/sweetalert2.all.min.js"></script>    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2-neutral/dist/sweetalert2.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inika:wght@400;700&display=swap');
+    </style>
+</head>
+<body>
+    <div class="box">
+        <nav>
+            <img src="./img/Logo.png" alt="">
+            <div class="menu">
+                   <a href="index.html">Головна</a>
+                <a href="#main">Про нас</a>
+                <a href="#aside">Меню</a>
+                <a href="#footer">Контакти</a>
+            </div>
+             
+           
+           
+            <div class="square">
+                <div class="vector_block"></div>
+                <img onclick="order2()" src="./img/Vector.png" alt="">
+            </div>
+
+            <div class="burger">
+                <div class="span"></div>
+            </div>
+        </nav>
+<header>
+    <div class="header_item1">
+        <h1>Доставка японської кухні<br> прямо до вас додому</h1>
+        <h3>Великий вибір смачної їжі</h3>
+        <button onclick="order()">Оформити замовлення</button>
+    </div>
+    <img src="./img/image 2.png" alt="">
+   
+    
+    
+</header>
+<main id="main">
+    <h1>Про нас</h1>
+    <div class="main_item1">
+        <p>У нас працють досвідчені кухарі, які зможуть вдосконалити ваші кулінарні смаки. Ми дбаємо про ваше здоров’я, тому кожна страва готується з особливої уваги до деталей. <br><br>Замовляйте у нас і готуйтесь до спалаху смакових рецепторів.</p>
+
+        <img src="./img/39246a1653e4116686636e0a31fc253c309c0013.png" alt="">
+    </div>
+    
+    
+
+</main>
+
+<aside id="aside">
+    <h1>Меню</h1>
+    <div class="block_menu">
+
+    </div>
+</aside>
+<section>
+    <h1><b>Залиште нам своє враження про нашу кухню</b></h1>
+
+<form action="#" id="form2">
+     
+            <input type="text" name="user_name" id="name" placeholder="Ваше ім’я">
+            <input type="email" name="user_email" id="email" placeholder="Email">
+            <textarea name="message" id="textarea" placeholder="Ваш відгук"></textarea>
+            <button id="btn_s" type="submit" onclick="sent(event)">Відправити</button>
+</form>
+
+
+</section>
+
+<footer id="footer">
+    <div class="footer_block">
+        <div class="footer_item">
+        <h6>Години роботи</h6>
+        <p>Пн-Вс<br>
+        з 09:00 до 22:00</p>
+    </div>
+    <div class="footer_item">
+        <h6>Телефон</h6>
+        <p>+380(96)666-66-66</p>
+    </div>
+    </div>
+    
+    <div class="footer_img">
+        <img src=".//img/be8d5d51c60f8296d68b974b16236e84a0b32115.png" alt="">
+        <img src=".//img/89d24d288e27fcf62cfeb38cbdbc061dcd03b395.png" alt="">
+        <img src=".//img/50dbfbbde1fb8ef1aa39d32cc18a65b7a783ee1a.png" alt="">
+    </div>
+    
+</footer>
+
+    </div>
+
+    <script>
+        document.querySelector('.burger').addEventListener('click', function(){
+    this.classList.toggle('active')
+    document.querySelector('.menu').classList.toggle('open')
+        })
+    </script>
+
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"> </script>
+    <script src="script.js"></script>
+</body>
+</html>
